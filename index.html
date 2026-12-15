@@ -1,26 +1,34 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>JVA | Home</title>
+    <title>JVA | Personal Portfolio</title>
 
-    <!-- Google Fonts -->
+    <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Nunito+Sans:wght@300;400;600;700;800&family=Oswald:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
 <header class="navbar">
-    <a href="index.html" class="logo">JVA<span>.</span></a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+    <a href="index.html" class="logo">
+        JVA<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation">
         ☰
     </button>
 
@@ -32,16 +40,28 @@
         <a href="development.html">Development</a>
         <a href="contact.html">Contact</a>
     </nav>
+
 </header>
+
 
 <main>
 
-    <!-- HOME HERO -->
+    <!-- =====================================
+         HERO SECTION
+    ====================================== -->
+
     <section class="home-hero">
+
+        <div class="hero-background-text">
+            JVA
+        </div>
 
         <div class="home-content">
 
-            <p class="eyebrow">INFORMATION TECHNOLOGY STUDENT</p>
+            <p class="eyebrow">
+                <span class="status-dot"></span>
+                INFORMATION TECHNOLOGY STUDENT
+            </p>
 
             <h1>
                 Creating my own
@@ -49,121 +69,399 @@
             </h1>
 
             <p class="home-description">
-                I am John Vincent Retirado Abasolo, an Information
-                Technology student exploring programming, web design,
-                and the creative possibilities of technology.
+                I am John Vincent Retirado Abasolo, an aspiring
+                technology professional with an interest in
+                programming, web development, and creating
+                meaningful digital experiences.
             </p>
 
             <div class="hero-actions">
+
                 <a href="portfolio.html" class="btn-primary">
                     EXPLORE MY WORK
+                    <span>↗</span>
                 </a>
 
                 <a href="about.html" class="btn-secondary">
                     GET TO KNOW ME
                 </a>
+
             </div>
 
-            <p class="home-index">
-                01 / A PERSONAL JOURNEY
-            </p>
+            <div class="home-index">
+                <span>01 / 06</span>
+                <span>MY PERSONAL PORTFOLIO</span>
+            </div>
 
         </div>
 
+
+        <!-- PROFILE IMAGE -->
         <div class="home-portrait">
 
-            <img src="assets/images/profile.jpg"
-                 alt="Portrait of John Vincent Retirado Abasolo">
+            <div class="portrait-frame">
 
-            <span class="portrait-caption">
-                JOHN VINCENT ABASOLO — JVA.
-            </span>
+                <img src="assets/images/profile.jpg"
+                     alt="Portrait of John Vincent Retirado Abasolo">
+
+                <span class="portrait-number">
+                    FIGURE. 01
+                </span>
+
+            </div>
+
+            <div class="portrait-caption">
+                JOHN VINCENT ABASOLO
+                <span>JVA. / PHILIPPINES</span>
+            </div>
 
         </div>
 
-        <div>
-            <p class="eyebrow">A BRIEF INTRODUCTION</p>
-            <h2>Learning, creating, and discovering.</h2>
+    </section>
+
+
+    <!-- =====================================
+         INTRODUCTION SECTION
+    ====================================== -->
+
+    <section class="home-introduction">
+
+        <div class="intro-label">
+            <p class="eyebrow">01 / A BRIEF INTRODUCTION</p>
         </div>
 
-        <div>
+        <div class="intro-content">
+
+            <h2>
+                Learning, creating,
+                and <span>discovering.</span>
+            </h2>
+
             <p>
-                Through my studies in Information Technology, I have
-                begun exploring computer systems, programming,
-                web development, and the different ways technology
-                can be used to solve problems.
+                My journey in Information Technology is driven
+                by curiosity and the desire to understand how
+                technology works. Through academic activities
+                and personal projects, I continue to develop my
+                skills in programming, web development, and
+                application design.
             </p>
 
             <a href="about.html" class="text-link">
-                More about me →
+                DISCOVER MY STORY →
             </a>
+
+        </div>
+
+        <div class="intro-side">
+
+            <div class="intro-stat">
+                <span>01</span>
+                <p>CURIOUS BY NATURE</p>
+            </div>
+
+            <div class="intro-stat">
+                <span>02</span>
+                <p>ALWAYS LEARNING</p>
+            </div>
+
+            <div class="intro-stat">
+                <span>03</span>
+                <p>BUILDING THROUGH EXPERIENCE</p>
+            </div>
+
         </div>
 
     </section>
 
-    <!-- FEATURED WORK -->
+
+    <!-- =====================================
+         AREAS OF INTEREST
+    ====================================== -->
+
+    <section class="home-interests">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">02 / WHAT I EXPLORE</p>
+
+            <h2>
+                Areas of <span>interest.</span>
+            </h2>
+
+        </div>
+
+        <div class="interests-grid">
+
+            <article class="interest-card">
+                <span>01</span>
+                <h3>Programming</h3>
+                <p>
+                    Exploring programming logic, problem-solving,
+                    algorithms, and object-oriented concepts.
+                </p>
+            </article>
+
+            <article class="interest-card">
+                <span>02</span>
+                <h3>Web Development</h3>
+                <p>
+                    Learning to build structured, responsive,
+                    and visually engaging websites.
+                </p>
+            </article>
+
+            <article class="interest-card">
+                <span>03</span>
+                <h3>Application Development</h3>
+                <p>
+                    Creating applications and exploring how
+                    software can help solve everyday problems.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FEATURED PROJECTS
+    ====================================== -->
+
     <section class="home-featured">
 
-        <p class="eyebrow">SELECTED PROJECTS</p>
+        <div class="featured-heading">
 
-        <h2>A glimpse of what I create.</h2>
+            <div>
+                <p class="eyebrow">03 / SELECTED PROJECTS</p>
+
+                <h2>
+                    A glimpse of what
+                    <span>I create.</span>
+                </h2>
+            </div>
+
+            <a href="portfolio.html" class="text-link">
+                VIEW ALL PROJECTS →
+            </a>
+
+        </div>
+
 
         <div class="featured-grid">
 
+            <!-- PROJECT 01 -->
             <article class="featured-card">
-                <span>01 / SYSTEM DEVELOPMENT</span>
-                <h3>School Canteen Order Processing</h3>
+
+                <div class="featured-top">
+                    <span>01 / SYSTEM DEVELOPMENT</span>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <div class="featured-symbol">
+                    01
+                </div>
+
+                <h3>
+                    School Canteen
+                    Order Processing
+                </h3>
+
                 <p>
-                    A Java Swing desktop application for organizing
-                    and managing customer orders.
+                    A Java Swing desktop application designed
+                    to organize customer orders, manage pending
+                    requests, and simplify the canteen ordering
+                    process.
                 </p>
+
+                <div class="featured-tags">
+                    <span>Java</span>
+                    <span>Java Swing</span>
+                    <span>OOP</span>
+                </div>
+
                 <a href="portfolio.html" class="text-link">
-                    View project →
+                    VIEW PROJECT →
                 </a>
+
             </article>
 
+
+            <!-- PROJECT 02 -->
             <article class="featured-card">
-                <span>02 / WEB DEVELOPMENT</span>
-                <h3>MotoDeals</h3>
+
+                <div class="featured-top">
+                    <span>02 / WEB DEVELOPMENT</span>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <div class="featured-symbol">
+                    02
+                </div>
+
+                <h3>
+                    MotoDeals
+                </h3>
+
                 <p>
                     A motorcycle-related website project created
-                    while exploring web development.
+                    to explore website structure, product
+                    presentation, and interactive web design.
                 </p>
+
+                <div class="featured-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
                 <a href="portfolio.html" class="text-link">
-                    View project →
+                    VIEW PROJECT →
                 </a>
+
             </article>
+
 
             <!-- PROJECT 03 -->
             <article class="featured-card">
-                <span>03 / PERSONAL WEB DEVELOPMENT</span>
-                <h3>My Personal Portfolio</h3>
+
+                <div class="featured-top">
+                    <span>03 / PERSONAL DEVELOPMENT</span>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <div class="featured-symbol">
+                    03
+                </div>
+
+                <h3>
+                    My Personal
+                    Portfolio
+                </h3>
+
                 <p>
-                    A personal website designed to introduce myself,
-                    showcase my skills, present my projects, and share
-                    my journey as an Information Technology student.
+                    A personal website created to introduce
+                    myself, showcase my academic work, present
+                    my skills, and document my journey as an
+                    Information Technology student.
                 </p>
+
+                <div class="featured-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
                 <a href="portfolio.html" class="text-link">
-                    View project →
+                    VIEW PROJECT →
                 </a>
+
             </article>
 
         </div>
 
     </section>
 
-    <!-- CLOSING STATEMENT -->
+
+    <!-- =====================================
+         ACADEMIC ACTIVITIES PREVIEW
+    ====================================== -->
+
+    <section class="home-academic">
+
+        <div class="academic-content">
+
+            <p class="eyebrow">
+                04 / BEYOND THE CLASSROOM
+            </p>
+
+            <h2>
+                Every activity
+                is a <span>learning experience.</span>
+            </h2>
+
+            <p>
+                From data structures and programming exercises
+                to web applications and practical projects,
+                each academic activity contributes to my
+                development and understanding of technology.
+            </p>
+
+            <a href="portfolio.html" class="btn-primary">
+                EXPLORE CLASS ACTIVITIES →
+            </a>
+
+        </div>
+
+        <div class="academic-subjects">
+
+            <div class="subject-item">
+                <span>IT20A</span>
+                <p>Data Structures and Algorithms</p>
+            </div>
+
+            <div class="subject-item">
+                <span>IT21A</span>
+                <p>Object-Oriented Programming</p>
+            </div>
+
+            <div class="subject-item">
+                <span>IT24A</span>
+                <p>Web and Application Development</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CLOSING STATEMENT
+    ====================================== -->
+
     <section class="home-ending">
-        <p>EXPLORE. CREATE. BECOME.</p>
-        <h2>There is always more to discover.</h2>
+
+        <p class="eyebrow">
+            05 / THE JOURNEY CONTINUES
+        </p>
+
+        <h2>
+            There is always
+            <span>more to discover.</span>
+        </h2>
+
+        <p>
+            Every project, experience, and challenge is another
+            opportunity to learn, improve, and become better.
+        </p>
+
+        <a href="contact.html" class="btn-primary">
+            LET'S CONNECT →
+        </a>
+
     </section>
 
 </main>
 
+
+<!-- FOOTER -->
 <footer class="footer">
-    <a href="index.html" class="logo">JVA<span>.</span></a>
-    <p>© 2026 JOHN VINCENT RETIRADO ABASOLO. ALL RIGHTS RESERVED.</p>
+
+    <a href="index.html" class="logo">
+        JVA<span>.</span>
+    </a>
+
+    <p>
+        © 2026 JOHN VINCENT RETIRADO ABASOLO.
+        ALL RIGHTS RESERVED.
+    </p>
+
+    <a href="#top" class="footer-top">
+        BACK TO TOP ↑
+    </a>
+
 </footer>
+
 
 <script src="js/script.js"></script>
 
