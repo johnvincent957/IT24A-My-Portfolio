@@ -1,129 +1,777 @@
 
-/* =========================================
-ABOUT PAGE
-========================================= */
+/* =====================================================
+   JVA — ABOUT PAGE
+   THEME: BLACK, WHITE, PINK AND GOLD
+   ===================================================== */
+
+
+/* =====================================================
+   01. ABOUT INTRO
+   ===================================================== */
 
 .about-page {
-    max-width: 1200px;
-    margin: auto;
-    padding: 50px 10%;
+    width: 100%;
+    overflow: hidden;
 }
 
-.about-hero {
-    padding: 65px 0;
+.about-intro {
+    position: relative;
+
+    min-height: 490px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 90px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(11, 11, 13, 1) 0%,
+            rgba(11, 11, 13, 0.96) 55%,
+            rgba(21, 19, 22, 0.8) 100%
+        );
+
     border-bottom: 1px solid var(--border);
 }
 
-.about-hero h1 {
-    max-width: 750px;
+.about-intro-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 720px;
+}
+
+.about-intro h1 {
+    margin: 25px 0;
+
     color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 6vw, 72px);
+
+    line-height: 1.17;
 }
 
-.about-hero p {
-    max-width: 650px;
-    line-height: 1.8;
+.about-intro h1 span {
+    color: var(--magenta);
 }
 
-.about-story {
-    padding: 65px 0;
-    border-bottom: 1px solid var(--border);
-}
+.about-intro-description {
+    max-width: 550px;
 
-.about-story h2 {
-    margin-bottom: 25px;
-}
+    color: var(--muted);
 
-.about-story p {
-    max-width: 750px;
+    font-size: 15px;
     line-height: 1.9;
 }
 
-.inspiration-section {
-    padding: 65px 0;
+.about-scroll-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 35px;
+
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    transition: 0.3s ease;
 }
 
-.inspiration-section h2 {
-    margin-bottom: 30px;
+.about-scroll-link:hover {
+    color: var(--light-gold);
+    transform: translateX(5px);
 }
 
-.inspiration-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+.about-scroll-link span {
+    font-size: 19px;
 }
 
-.inspiration-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 25px;
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease,
-                border-color 0.3s ease;
+/* INTRO DECORATION */
+
+.about-intro-decoration {
+    position: absolute;
+    right: 8%;
+    bottom: 35px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    pointer-events: none;
 }
 
-.inspiration-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--magenta);
-    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.10);
+.about-intro-decoration span {
+    color: rgba(212, 175, 106, 0.07);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(100px, 18vw, 250px);
+    font-weight: 700;
+    line-height: 1;
 }
 
-.inspiration-card h3 {
-    color: var(--light-magenta);
+.about-intro-decoration p {
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
 }
 
-.inspiration-card p {
+
+/* =====================================================
+   02. PERSONAL STORY
+   ===================================================== */
+
+.my-personal-story {
+    padding: 110px 10%;
+}
+
+.story-heading {
+    max-width: 700px;
+    margin-bottom: 75px;
+}
+
+.story-heading h2 {
+    margin: 20px 0;
+
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+
+    line-height: 1.25;
+}
+
+.story-heading h2 span {
+    color: var(--magenta);
+}
+
+.story-subtitle {
+    max-width: 560px;
+
     color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* STORY TWO-COLUMN LAYOUT */
+
+.story-layout {
+    display: grid;
+
+    grid-template-columns: 0.65fr 1.35fr;
+
+    gap: 90px;
+
+    align-items: start;
+}
+
+/* STORY SIDE */
+
+.story-side {
+    position: sticky;
+    top: 120px;
+
+    padding: 35px 25px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--gold);
+}
+
+.story-side-number {
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.story-side h3 {
+    margin: 45px 0 20px;
+
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.story-side h3 span {
+    color: var(--magenta);
+}
+
+.story-side > p:not(.story-side-number):not(.story-side-caption) {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.story-side-line {
+    width: 55px;
+    height: 2px;
+
+    margin: 35px 0 20px;
+
+    background: var(--gold);
+}
+
+.story-side-caption {
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+/* STORY CHAPTERS */
+
+.story-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.story-chapter {
+    display: grid;
+
+    grid-template-columns: 55px 1fr;
+
+    gap: 25px;
+
+    padding: 0 0 45px;
+    margin-bottom: 40px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.chapter-number {
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 19px;
+}
+
+.chapter-label {
+    margin-bottom: 12px;
+
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.story-chapter h3 {
+    margin-bottom: 18px;
+
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+}
+
+.story-chapter div > p:last-child {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* =====================================================
+   03. BACKGROUND SECTION
+   ===================================================== */
+
+.about-background {
+    padding: 100px 10%;
+
+    background: var(--surface);
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.background-heading {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.background-heading h2 {
+    margin-top: 20px;
+
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 52px);
+}
+
+.background-heading h2 span {
+    color: var(--magenta);
+}
+
+.background-content {
+    display: grid;
+
+    grid-template-columns: 0.6fr 1.4fr;
+
+    gap: 70px;
+}
+
+/* BACKGROUND NUMBER */
+
+.background-number {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.background-number span {
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 90px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.background-number p {
+    margin-top: 15px;
+
+    color: var(--muted);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* BACKGROUND TEXT */
+
+.background-description p {
+    margin-bottom: 20px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* =====================================================
+   04. PERSONAL VALUES
+   ===================================================== */
+
+.about-values {
+    padding: 110px 10%;
+}
+
+.values-heading {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.values-heading h2 {
+    margin: 20px 0;
+
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 52px);
+}
+
+.values-heading h2 span {
+    color: var(--magenta);
+}
+
+.values-heading > p:last-child {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* VALUES GRID */
+
+.values-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.value-item {
+    position: relative;
+
+    min-height: 290px;
+
+    padding: 30px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    transition: 0.3s ease;
+}
+
+.value-item:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.value-number {
+    position: absolute;
+    top: 22px;
+    right: 25px;
+
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+}
+
+.value-icon {
+    margin: 30px 0;
+
+    color: var(--magenta);
+
+    font-size: 35px;
+}
+
+.value-item h3 {
+    margin-bottom: 15px;
+
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+}
+
+.value-item p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   05. PERSONAL INTERESTS
+   ===================================================== */
+
+.about-interests {
+    padding: 100px 10%;
+
+    background: var(--surface);
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.interests-heading {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.interests-heading h2 {
+    margin: 20px 0;
+
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 52px);
+}
+
+.interests-heading h2 span {
+    color: var(--magenta);
+}
+
+.interests-heading > p:last-child {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* INTEREST ROWS */
+
+.interest-list {
+    border-top: 1px solid var(--border);
+}
+
+.interest-row {
+    display: grid;
+
+    grid-template-columns: 50px 1fr 1.2fr 30px;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 30px 10px;
+
+    border-bottom: 1px solid var(--border);
+
+    transition: 0.3s ease;
+}
+
+.interest-row:hover {
+    padding-left: 20px;
+    background: rgba(212, 175, 106, 0.035);
+}
+
+.interest-number {
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+}
+
+.interest-title h3 {
+    color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+.interest-title p {
+    margin-top: 5px;
+
+    color: var(--gold);
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.interest-description {
+    color: var(--muted);
+
+    font-size: 13px;
     line-height: 1.8;
 }
 
-.about-closing {
-    padding: 60px 30px;
+.interest-arrow {
+    color: var(--magenta);
+    font-size: 21px;
+
+    transition: 0.3s ease;
+}
+
+.interest-row:hover .interest-arrow {
+    color: var(--gold);
+    transform: translate(3px, -3px);
+}
+
+
+/* =====================================================
+   06. CLOSING SECTION
+   ===================================================== */
+
+.about-ending {
+    padding: 120px 10%;
+
     text-align: center;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
 }
 
-.about-closing h2 {
-    margin-bottom: 15px;
+.about-ending h2 {
+    max-width: 750px;
+
+    margin: 20px auto;
+
     color: var(--text);
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 65px);
+
+    line-height: 1.2;
 }
 
-.about-closing p {
-    max-width: 600px;
-    margin: 0 auto;
+.about-ending h2 span {
+    color: var(--magenta);
+}
+
+.about-ending > p:not(.eyebrow) {
+    max-width: 550px;
+
+    margin: 0 auto 35px;
+
     color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.9;
 }
 
-/* ABOUT RESPONSIVE DESIGN */
-
-@media (max-width: 800px) {
-    .about-page {
-        padding: 40px 7%;
-    }
-
-    .inspiration-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+.about-ending .btn-primary span {
+    margin-left: 8px;
+    font-size: 16px;
 }
 
-@media (max-width: 600px) {
-    .about-page {
-        padding: 30px 6%;
+
+/* =====================================================
+   07. RESPONSIVE — TABLET
+   ===================================================== */
+
+@media (max-width: 1000px) {
+
+    .story-layout {
+        grid-template-columns: 0.7fr 1.3fr;
+        gap: 40px;
     }
 
-    .about-hero,
-    .about-story,
-    .inspiration-section {
-        padding: 45px 0;
+    .background-content {
+        gap: 40px;
     }
 
-    .inspiration-grid {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .interest-row {
+        grid-template-columns: 40px 1fr 1fr 25px;
+        gap: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   08. RESPONSIVE — MOBILE
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .about-intro {
+        min-height: 450px;
+        padding: 75px 7%;
+    }
+
+    .about-intro h1 {
+        font-size: 43px;
+    }
+
+    .about-intro-decoration {
+        right: 5%;
+        bottom: 20px;
+    }
+
+    .about-intro-decoration span {
+        font-size: 110px;
+    }
+
+    .my-personal-story,
+    .about-values {
+        padding: 75px 7%;
+    }
+
+    .story-heading {
+        margin-bottom: 45px;
+    }
+
+    .story-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .story-side {
+        position: relative;
+        top: auto;
+    }
+
+    .story-side h3 {
+        margin: 25px 0 15px;
+    }
+
+    .story-chapter {
+        grid-template-columns: 35px 1fr;
+        gap: 15px;
+        margin-bottom: 30px;
+        padding-bottom: 30px;
+    }
+
+    .story-chapter h3 {
+        font-size: 23px;
+    }
+
+    .about-background,
+    .about-interests {
+        padding: 75px 7%;
+    }
+
+    .background-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .background-number span {
+        font-size: 65px;
+    }
+
+    .values-grid {
         grid-template-columns: 1fr;
     }
 
-    .about-closing {
-        padding: 40px 20px;
+    .value-item {
+        min-height: 250px;
     }
+
+    .interest-row {
+        grid-template-columns: 35px 1fr 25px;
+        gap: 12px;
+        padding: 25px 5px;
+    }
+
+    .interest-description {
+        grid-column: 2 / 3;
+    }
+
+    .interest-arrow {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    .about-ending {
+        padding: 85px 7%;
+    }
+
+}
+
+
+/* =====================================================
+   09. RESPONSIVE — SMALL PHONES
+   ===================================================== */
+
+@media (max-width: 420px) {
+
+    .about-intro h1 {
+        font-size: 38px;
+    }
+
+    .story-heading h2,
+    .background-heading h2,
+    .values-heading h2,
+    .interests-heading h2 {
+        font-size: 34px;
+    }
+
+    .story-chapter {
+        grid-template-columns: 28px 1fr;
+        gap: 10px;
+    }
+
+    .story-chapter h3 {
+        font-size: 21px;
+    }
+
+    .interest-title h3 {
+        font-size: 18px;
+    }
+
 }
