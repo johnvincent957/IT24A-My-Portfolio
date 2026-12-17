@@ -391,6 +391,16 @@ html {
         linear-gradient(135deg, #251923, #0D0A0E);
 }
 
+.project-art-gear {
+    background:
+        radial-gradient(
+            circle at 20% 80%,
+            rgba(90, 158, 200, 0.18),
+            transparent 42%
+        ),
+        linear-gradient(135deg, #171A27, #0D0A0E);
+}
+
 
 /* =========================================
    PROJECT DETAILS
