@@ -19,6 +19,71 @@
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <style>
+        .location-map-section {
+            padding: 100px 10%;
+            background: var(--background);
+            border-top: 1px solid var(--border);
+        }
+
+        .location-map-heading {
+            max-width: 700px;
+            margin-bottom: 35px;
+        }
+
+        .location-map-heading h2 {
+            margin-bottom: 15px;
+            color: var(--text);
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(35px, 4vw, 55px);
+            font-weight: 500;
+            line-height: 1.2;
+        }
+
+        .location-map-heading h2 span {
+            color: var(--magenta);
+            font-style: italic;
+        }
+
+        .location-map-heading > p:not(.eyebrow) {
+            color: var(--muted);
+            font-family: 'Manrope', sans-serif;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        #location-map {
+            width: 100%;
+            height: 480px;
+            border: 1px solid var(--border);
+            z-index: 0;
+        }
+
+        .location-map-note {
+            margin-top: 14px;
+            color: var(--muted);
+            font-family: 'Nunito Sans', sans-serif;
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 1000px) {
+            .location-map-section {
+                padding: 85px 7%;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .location-map-section {
+                padding: 75px 7%;
+            }
+
+            #location-map {
+                height: 380px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -264,6 +329,22 @@
         </section>
 
 
+        <!-- MANOLO FORTICH MAP -->
+        <section class="location-map-section" aria-labelledby="location-map-title">
+            <div class="location-map-heading">
+                <p class="eyebrow">AROUND MANOLO FORTICH</p>
+                <h2 id="location-map-title">Places that feel <span>like home.</span></h2>
+                <p>Explore NBSC and familiar places around Manolo Fortich, Bukidnon.</p>
+            </div>
+
+            <div id="location-map" role="application" aria-label="Map of Manolo Fortich with ten location markers"></div>
+            <p class="location-map-note">
+                Markers are approximate reference locations. The home marker indicates Zone 2, Dicklum,
+                and does not identify a specific house. Map data © OpenStreetMap contributors.
+            </p>
+        </section>
+
+
         <!-- FINAL MESSAGE -->
         <section class="contact-ending">
 
@@ -301,6 +382,38 @@
 
 
     <!-- JAVASCRIPT -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        const map = L.map("location-map", { scrollWheelZoom: false });
+
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
+            maxZoom: 19
+        }).addTo(map);
+
+        const locations = [
+            { name: "Northern Bukidnon State College (NBSC)", coordinates: [8.3602769, 124.8683567] },
+            { name: "Jollibee", coordinates: [8.3673813, 124.8653005] },
+            { name: "Immaculate Conception Church", coordinates: [8.3685484, 124.8658339] },
+            { name: "Manolo Fortich Municipal Police Station", coordinates: [8.3695445, 124.8680586] },
+            { name: "Manolo Fortich Fire Station", coordinates: [8.3693533, 124.8679534] },
+            { name: "Prince Hypermart", coordinates: [8.3672531, 124.8671525] },
+            { name: "Manolo Fortich Gymnasium", coordinates: [8.3684760, 124.8667423] },
+            { name: "7-Eleven", coordinates: [8.3675230, 124.8651080] },
+            { name: "MR.DIY", coordinates: [8.3674815, 124.8658652] },
+            { name: "My house — Zone 2, Dicklum", coordinates: [8.3725416, 124.8492949] }
+        ];
+
+        const markerBounds = [];
+        locations.forEach(function (location) {
+            const marker = L.marker(location.coordinates)
+                .addTo(map)
+                .bindPopup(location.name);
+            markerBounds.push(marker.getLatLng());
+        });
+
+        map.fitBounds(markerBounds, { padding: [30, 30], maxZoom: 15 });
+    </script>
     <script src="js/script.js"></script>
 
 </body>
